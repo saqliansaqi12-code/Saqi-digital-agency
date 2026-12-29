@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Saqi Digital Agency | Grow Your Business With Digital Solutions</title>
+  <meta name="description" content="Saqi Digital Agency is a premier digital engineering and creative growth studio empowering startups, small businesses, and enterprises worldwide." />
+  <meta name="keywords" content="Saqi Digital Agency, digital solutions, web development, graphic design, SEO, social media marketing, AI automation, Islamabad" />
+
+  <!-- OpenGraph Meta Tags -->
+  <meta property="og:title" content="Saqi Digital Agency | Grow Your Business With Digital Solutions" />
+  <meta property="og:description" content="Premier digital engineering studio empowering startups and growing businesses." />
+  <meta property="og:type" content="website" />
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+</head>
+<body>
+
+  <!-- Mobile Menu Backdrop -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+
+  <!-- ==========================================================================
+       1. Navigation Bar (Premium International Style)
+       ========================================================================== -->
+  <header class="header">
+    <div class="container header-container">
+      <!-- Unique Modern SAQI Logo -->
+      <a href="#home" class="brand-logo" aria-label="Saqi Digital Agency Home">
+        <svg class="brand-logo-svg" viewBox="0 0 280 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="headerSaqiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#38bdf8" />
+              <stop offset="50%" stop-color="#3b82f6" />
+              <stop offset="100%" stop-color="#8b5cf6" />
+            </linearGradient>
+            <filter id="headerLogoShadow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#3b82f6" flood-opacity="0.4" />
+            </filter>
+          </defs>
+          <!-- Modern Emblem -->
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#0f172a" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+          <path d="M 44 20 C 44 14 36 12 28 12 C 18 12 14 18 14 24 C 14 34 38 31 38 41 C 38 48 30 49 24 49 C 16 49 14 43 14 41" 
+                stroke="url(#headerSaqiGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#headerLogoShadow)"/>
+          <circle cx="44" cy="20" r="3.5" fill="#38bdf8" />
+          <circle cx="14" cy="41" r="3.5" fill="#8b5cf6" />
+          <path d="M 27 27 L 33 33" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.9" />
+          <!-- Typography -->
+          <text x="76" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="800" letter-spacing="-0.03em" fill="#ffffff">SAQI</text>
+          <text x="146" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="800" letter-spacing="-0.03em" fill="url(#headerSaqiGrad)">.</text>
+          <text x="77" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="700" letter-spacing="0.22em" fill="#94a3b8">DIGITAL AGENCY</text>
+        </svg>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav_about">About Us</a></li>
+        <li><a href="#services" class="nav-link" data-i18n="nav_services">Services</a></li>
+        <li><a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">Portfolio</a></li>
+        <li><a href="#why-us" class="nav-link" data-i18n="nav_why_us">Why Choose Us</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact Us</a></li>
+      </ul>
+
+      <!-- Action Controls (Language Toggle, Theme Toggle, CTA, Mobile Toggle) -->
+      <div class="header-actions">
+        <!-- Bilingual Switcher: English / Urdu -->
+        <button id="langToggle" class="switch-btn" title="Toggle English / اردو" aria-label="Switch Language">
+          <i class="fa-solid fa-globe"></i> اردو
+        </button>
+
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="switch-btn" title="Toggle Theme" aria-label="Toggle Theme">
+          <i class="fa-solid fa-sun"></i>
+        </button>
+
+        <!-- Primary Header CTA -->
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav_get_in_touch">Get in Touch</a>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       2. Hero Section
+       ========================================================================== -->
+  <section class="hero" id="home">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+
+    <div class="container hero-grid">
+      <!-- Hero Content -->
+      <div class="hero-content">
+        <div class="badge">
+          <span class="live-dot"></span>
+          <span data-i18n="hero_badge">🚀 Premier Digital Agency for Startups & Growing Businesses</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero_title">Grow Your Business With </span>
+          <span class="text-gradient" data-i18n="hero_title_highlight">Digital Solutions.</span>
+        </h1>
+
+        <p class="hero-desc" data-i18n="hero_desc">
+          We help small businesses, startups, and entrepreneurs scale their online presence through modern web development, high-impact graphic design, strategic SEO, targeted marketing, and smart AI automation.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">
+            <span data-i18n="hero_btn_get_started">Get Started</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#services" class="btn btn-secondary">
+            <span data-i18n="hero_btn_explore">Explore Services</span>
+            <i class="fa-solid fa-layer-group"></i>
+          </a>
+          <button onclick="openAgencyWhatsApp()" class="btn btn-whatsapp" aria-label="Contact on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="hero_btn_whatsapp">WhatsApp Us</span>
+          </button>
+        </div>
+
+        <!-- Agency Pillars / Quick Stats -->
+        <div class="hero-quick-stats">
+          <div class="quick-stat-box">
+            <h4 data-i18n="stat_clients_title">Target Focused</h4>
+            <p data-i18n="stat_clients_desc">Tailored for startups & SMBs</p>
+          </div>
+          <div class="quick-stat-box">
+            <h4 data-i18n="stat_support_title">Direct Support</h4>
+            <p data-i18n="stat_support_desc">WhatsApp & email communication</p>
+          </div>
+          <div class="quick-stat-box">
+            <h4 data-i18n="stat_delivery_title">Agile Sprints</h4>
+            <p data-i18n="stat_delivery_desc">Fast, reliable project turnaround</p>
+          </div>
+          <div class="quick-stat-box">
+            <h4 data-i18n="stat_quality_title">Modern Tech</h4>
+            <p data-i18n="stat_quality_desc">Clean code & scalable design</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Showcase -->
+      <div class="hero-visual">
+        <div class="hero-feature-card">
+          <div class="hero-feature-header">
+            <div class="feature-dots">
+              <span class="dot dot-blue"></span>
+              <span class="dot dot-purple"></span>
+              <span class="dot dot-emerald"></span>
+            </div>
+            <span class="pill-status" data-i18n="hero_card_badge">Digital Acceleration</span>
+          </div>
+
+          <div class="hero-feature-body">
+            <div class="feature-mini-pill">
+              <div class="pill-info">
+                <h5 data-i18n="s1_title">Website Development</h5>
+                <p>Next.js, React & Core Web Vitals Optimization</p>
+              </div>
+              <span class="pill-status">Active</span>
+            </div>
+
+            <div class="feature-mini-pill">
+              <div class="pill-info">
+                <h5 data-i18n="s5_title">AI Automation</h5>
+                <p>Custom Chatbots & Autonomous CRM Pipelines</p>
+              </div>
+              <span class="pill-status">24/7 Live</span>
+            </div>
+
+            <div class="feature-mini-pill">
+              <div class="pill-info">
+                <h5 data-i18n="s3_title">SEO Optimization</h5>
+                <p>High-Intent Organic Keyword Rankings</p>
+              </div>
+              <span class="pill-status">Scaling</span>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-badge floating-badge-1">
+            <div class="badge-icon badge-icon-blue">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div>
+              <div style="font-weight: 700; font-size: 0.92rem;">Clean Architecture</div>
+              <div style="font-size: 0.76rem; color: var(--text-muted);">High Speed & Mobile First</div>
+            </div>
+          </div>
+
+          <div class="floating-badge floating-badge-2">
+            <div class="badge-icon badge-icon-purple">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <div>
+              <div style="font-weight: 700; font-size: 0.92rem;">Engineered to Scale</div>
+              <div style="font-size: 0.76rem; color: var(--text-muted);">Maximum ROI Execution</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. About Us Section (Introduction, Mission, Vision, Goals)
+       ========================================================================== -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <!-- Left Visual -->
+      <div class="about-visual">
+        <div class="about-img-box">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Saqi Digital Agency Team Workspace" loading="lazy" />
+          <div class="about-tag-badge">
+            <h4 data-i18n="brand_name">Saqi Digital Agency</h4>
+            <p data-i18n="brand_tagline">Grow Your Business With Digital Solutions.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Content -->
+      <div class="about-content">
+        <div class="badge">
+          <span class="live-dot"></span>
+          <span data-i18n="about_badge">ABOUT SAQI DIGITAL AGENCY</span>
+        </div>
+        <h2 data-i18n="about_title">Your Growth Partner in the Digital Age</h2>
+        <p class="about-text" data-i18n="about_intro_p1">
+          Saqi Digital Agency is a forward-thinking digital solutions provider founded to empower entrepreneurs, small businesses, and emerging enterprises. In today's competitive landscape, having an ordinary website or static social presence is no longer enough.
+        </p>
+        <p class="about-text" data-i18n="about_intro_p2">
+          We act as your dedicated digital team—combining strategic thinking, clean engineering, modern UI/UX design, and intelligent automation to build digital assets that attract customers, generate leads, and streamline business operations.
+        </p>
+
+        <!-- Mission & Vision Cards -->
+        <div class="mv-grid">
+          <div class="mv-card">
+            <h4><i class="fa-solid fa-bullseye"></i> <span data-i18n="mission_title">Our Mission</span></h4>
+            <p data-i18n="mission_desc">To deliver accessible, high-performance, and conversion-focused digital solutions that help ambitious businesses grow with confidence.</p>
+          </div>
+          <div class="mv-card">
+            <h4><i class="fa-solid fa-eye"></i> <span data-i18n="vision_title">Our Vision</span></h4>
+            <p data-i18n="vision_desc">To become the most dependable and results-oriented digital partner for startups and businesses expanding into the modern economy.</p>
+          </div>
+        </div>
+
+        <!-- Goals Card -->
+        <div class="goals-card">
+          <h4><i class="fa-solid fa-flag-checkered" style="color: var(--brand-cyan);"></i> <span data-i18n="goals_title">Our Core Goals</span></h4>
+          <ul class="goals-list">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="goal_1">Deliver clean, high-speed, and secure web platforms.</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="goal_2">Craft unforgettable brand identities that resonate.</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="goal_3">Drive measurable growth through organic and paid channels.</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="goal_4">Automate repetitive business workflows to save time.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. Services Section (6 Attractive Service Cards)
+       ========================================================================== -->
+  <section class="section" id="services" style="background: rgba(255, 255, 255, 0.01);">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">
+          <span class="live-dot"></span>
+          <span data-i18n="services_badge">OUR EXPERTISE</span>
+        </div>
+        <h2 class="section-title" data-i18n="services_title">Comprehensive Digital Services</h2>
+        <p class="section-subtitle" data-i18n="services_subtitle">
+          End-to-end digital capabilities designed to take your brand from initial concept to scalable market leadership.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- 1. Website Development -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon-box service-icon-1">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <span class="service-badge" data-i18n="s1_tag">Most Popular</span>
+          </div>
+          <h3 data-i18n="s1_title">Website Development</h3>
+          <p data-i18n="s1_desc">Custom, ultra-responsive, and fast-loading websites built with modern standards for optimal performance on mobile, tablet, and desktop.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s1_f1">Responsive & mobile-first architecture</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s1_f2">Modern business websites & web applications</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s1_f3">Fast page speed & search-friendly structure</span></li>
+          </ul>
+          <div class="service-card-actions">
+            <button class="service-action-btn" data-service-name="Website Development">
+              <span data-i18n="service_inquire_btn">Inquire for this Service</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="service-details-btn open-service-modal" data-service-key="web">
+              <i class="fa-solid fa-circle-info"></i> <span data-i18n="service_view_details">View Deliverables</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Graphic Designing -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon-box service-icon-2">
+              <i class="fa-solid fa-pen-nib"></i>
+            </div>
+            <span class="service-badge" data-i18n="s2_tag">Creative Identity</span>
+          </div>
+          <h3 data-i18n="s2_title">Graphic Designing</h3>
+          <p data-i18n="s2_desc">High-impact visual branding, professional logos, and marketing creatives that establish immediate trust and brand authority.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s2_f1">Brand identity, logos & style guidelines</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s2_f2">Social media post designs & advertising creatives</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s2_f3">Marketing materials, banners & presentation decks</span></li>
+          </ul>
+          <div class="service-card-actions">
+            <button class="service-action-btn" data-service-name="Graphic Designing">
+              <span data-i18n="service_inquire_btn">Inquire for this Service</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="service-details-btn open-service-modal" data-service-key="graphic">
+              <i class="fa-solid fa-circle-info"></i> <span data-i18n="service_view_details">View Deliverables</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. SEO Optimization -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon-box service-icon-3">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+            <span class="service-badge" data-i18n="s3_tag">Organic Growth</span>
+          </div>
+          <h3 data-i18n="s3_title">SEO Optimization</h3>
+          <p data-i18n="s3_desc">Strategic search engine optimization designed to improve organic rankings, attract qualified leads, and outperform competitors.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s3_f1">Technical on-page & site architecture audits</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s3_f2">Keyword research & content optimization</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s3_f3">Local SEO & Google Business Profile visibility</span></li>
+          </ul>
+          <div class="service-card-actions">
+            <button class="service-action-btn" data-service-name="SEO Optimization">
+              <span data-i18n="service_inquire_btn">Inquire for this Service</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="service-details-btn open-service-modal" data-service-key="seo">
+              <i class="fa-solid fa-circle-info"></i> <span data-i18n="service_view_details">View Deliverables</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. Social Media Marketing -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon-box service-icon-4">
+              <i class="fa-solid fa-bullhorn"></i>
+            </div>
+            <span class="service-badge" data-i18n="s4_tag">High ROI Ads</span>
+          </div>
+          <h3 data-i18n="s4_title">Social Media Marketing</h3>
+          <p data-i18n="s4_desc">Targeted advertising and content strategies on Meta, Google, and LinkedIn that convert viewers into active customers.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s4_f1">Paid ad management (Meta & Google Ads)</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s4_f2">Content scheduling & audience growth strategy</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s4_f3">Performance tracking & conversion analytics</span></li>
+          </ul>
+          <div class="service-card-actions">
+            <button class="service-action-btn" data-service-name="Social Media Marketing">
+              <span data-i18n="service_inquire_btn">Inquire for this Service</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="service-details-btn open-service-modal" data-service-key="smm">
+              <i class="fa-solid fa-circle-info"></i> <span data-i18n="service_view_details">View Deliverables</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. AI Automation -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon-box service-icon-5">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <span class="service-badge" data-i18n="s5_tag">Smart Intelligence</span>
+          </div>
+          <h3 data-i18n="s5_title">AI Automation</h3>
+          <p data-i18n="s5_desc">Intelligent workflow automation and conversational AI agents that save hours of manual work and capture customer inquiries 24/7.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s5_f1">Custom AI customer support chatbots</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s5_f2">Workflow automation (Zapier, Make, CRM pipelines)</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s5_f3">Automated lead collection & notification alerts</span></li>
+          </ul>
+          <div class="service-card-actions">
+            <button class="service-action-btn" data-service-name="AI Automation">
+              <span data-i18n="service_inquire_btn">Inquire for this Service</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="service-details-btn open-service-modal" data-service-key="ai">
+              <i class="fa-solid fa-circle-info"></i> <span data-i18n="service_view_details">View Deliverables</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 6. Business Solutions -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon-box service-icon-6">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <span class="service-badge" data-i18n="s6_tag">Scale & Strategy</span>
+          </div>
+          <h3 data-i18n="s6_title">Business Solutions</h3>
+          <p data-i18n="s6_desc">Tailored digital consulting, CRM setup, and digital operational frameworks that help your company run efficiently as it scales.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s6_f1">CRM & customer management system setup</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s6_f2">Business workflow optimization & consulting</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s6_f3">Digital transformation roadmaps for growing firms</span></li>
+          </ul>
+          <div class="service-card-actions">
+            <button class="service-action-btn" data-service-name="Business Solutions">
+              <span data-i18n="service_inquire_btn">Inquire for this Service</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="service-details-btn open-service-modal" data-service-key="business">
+              <i class="fa-solid fa-circle-info"></i> <span data-i18n="service_view_details">View Deliverables</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. Portfolio Section (Project Concepts & Gallery)
+       ========================================================================== -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">
+          <span class="live-dot"></span>
+          <span data-i18n="portfolio_badge">FEATURED WORK</span>
+        </div>
+        <h2 class="section-title" data-i18n="portfolio_title">Recent Project Concepts & Case Studies</h2>
+        <p class="section-subtitle" data-i18n="portfolio_subtitle">
+          Take a closer look at our project concepts and digital executions across web development, design, and automation.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Projects</button>
+        <button class="filter-btn" data-filter="web" data-i18n="filter_web">Web Development</button>
+        <button class="filter-btn" data-filter="graphic" data-i18n="filter_graphic">Graphic Design</button>
+        <button class="filter-btn" data-filter="seo" data-i18n="filter_seo">SEO & Marketing</button>
+        <button class="filter-btn" data-filter="ai" data-i18n="filter_ai">AI & Automation</button>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="portfolio-grid">
+        <!-- Project 1: Web -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80" alt="FinTech Banking Portal Concept" loading="lazy" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p1_cat">Website Development</span>
+            <h3 class="portfolio-title" data-i18n="p1_title">FinTech Banking Portal Concept</h3>
+            <p class="portfolio-desc" data-i18n="p1_desc">A responsive, modern web banking interface engineered with high security, clean typography, and fast performance.</p>
+            <button class="portfolio-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_btn">View Project Details</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 2: Graphic Design -->
+        <div class="portfolio-item" data-category="graphic">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=700&q=80" alt="Luxe Minimalist Brand Identity" loading="lazy" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p2_cat">Graphic Designing</span>
+            <h3 class="portfolio-title" data-i18n="p2_title">Luxe Minimalist Brand Identity</h3>
+            <p class="portfolio-desc" data-i18n="p2_desc">Complete visual identity package including vector logo, color palette, social templates, and brand style manual.</p>
+            <button class="portfolio-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_btn">View Project Details</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 3: SEO -->
+        <div class="portfolio-item" data-category="seo">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" alt="Organic SaaS SEO Architecture" loading="lazy" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p3_cat">SEO Optimization</span>
+            <h3 class="portfolio-title" data-i18n="p3_title">Organic SaaS SEO Architecture</h3>
+            <p class="portfolio-desc" data-i18n="p3_desc">In-depth keyword mapping, technical speed overhaul, and structured schema implementation for sustainable organic visibility.</p>
+            <button class="portfolio-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_btn">View Project Details</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 4: Web -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0a67c5574f73?auto=format&fit=crop&w=700&q=80" alt="OmniStore E-Commerce Storefront" loading="lazy" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p4_cat">Website Development</span>
+            <h3 class="portfolio-title" data-i18n="p4_title">OmniStore E-Commerce Storefront</h3>
+            <p class="portfolio-desc" data-i18n="p4_desc">Fast, mobile-optimized online shopping experience with seamless product browsing and intuitive checkout flow.</p>
+            <button class="portfolio-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_btn">View Project Details</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 5: AI -->
+        <div class="portfolio-item" data-category="ai">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=700&q=80" alt="Automated Customer Support Agent" loading="lazy" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p5_cat">AI Automation</span>
+            <h3 class="portfolio-title" data-i18n="p5_title">Automated Customer Support Agent</h3>
+            <p class="portfolio-desc" data-i18n="p5_desc">Intelligent AI assistant handling common customer inquiries, lead qualification, and automatic CRM routing.</p>
+            <button class="portfolio-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_btn">View Project Details</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 6: Marketing -->
+        <div class="portfolio-item" data-category="seo">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=700&q=80" alt="Growth Campaign & Creative Assets" loading="lazy" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p6_cat">Social Media Marketing</span>
+            <h3 class="portfolio-title" data-i18n="p6_title">Growth Campaign & Creative Assets</h3>
+            <p class="portfolio-desc" data-i18n="p6_desc">High-converting social ad creatives and targeted campaign setup focused on lead generation for service businesses.</p>
+            <button class="portfolio-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_btn">View Project Details</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. Why Choose Us Section (6 Concrete Agency Pillars)
+       ========================================================================== -->
+  <section class="section" id="why-us" style="background: rgba(37, 99, 235, 0.02);">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">
+          <span class="live-dot"></span>
+          <span data-i18n="why_badge">THE SAQI ADVANTAGE</span>
+        </div>
+        <h2 class="section-title" data-i18n="why_title">Why Partner With Saqi Digital Agency?</h2>
+        <p class="section-subtitle" data-i18n="why_subtitle">
+          We prioritize clean execution, transparent communication, and solutions that directly support your business bottom line.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3 data-i18n="why_1_title">Tailored to Your Goals</h3>
+          <p data-i18n="why_1_desc">We don't do one-size-fits-all. Every website, design, and automation workflow is built specifically around your business goals.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-code"></i></div>
+          <h3 data-i18n="why_2_title">Modern, Scalable Code</h3>
+          <p data-i18n="why_2_desc">We utilize modern, clean technologies that ensure your website is lightning fast, mobile responsive, and easy to maintain.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+          <h3 data-i18n="why_3_title">Transparent & Honest</h3>
+          <p data-i18n="why_3_desc">No hidden fees, no buzzword fluff. You receive straightforward pricing, clear milestone updates, and honest recommendations.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-stopwatch"></i></div>
+          <h3 data-i18n="why_4_title">Fast Turnaround Time</h3>
+          <p data-i18n="why_4_desc">Agile sprints allow us to deliver professional results promptly, helping you launch and start acquiring clients faster.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <h3 data-i18n="why_5_title">Direct WhatsApp & Email Support</h3>
+          <p data-i18n="why_5_desc">Quick communication directly with our technical team so questions are answered promptly without endless ticketing delays.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-cubes"></i></div>
+          <h3 data-i18n="why_6_title">End-to-End Capabilities</h3>
+          <p data-i18n="why_6_desc">From your logo and website to your marketing campaigns and AI chatbots—all your digital needs managed under one roof.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. Contact Us Section (Working Form + WhatsApp & Email Integration)
+       ========================================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">
+          <span class="live-dot"></span>
+          <span data-i18n="contact_badge">START A CONVERSATION</span>
+        </div>
+        <h2 class="section-title" data-i18n="contact_title">Let's Discuss Your Project</h2>
+        <p class="section-subtitle" data-i18n="contact_subtitle">
+          Ready to take your business to the next level? Send us an inquiry or reach out directly on WhatsApp or Email.
+        </p>
+      </div>
+
+      <!-- Interactive Project Scope Estimator -->
+      <div class="estimator-card">
+        <div class="estimator-header">
+          <div class="badge" style="margin-bottom: 0.6rem;">
+            <i class="fa-solid fa-calculator" style="color: var(--brand-cyan); margin-right: 6px;"></i>
+            <span data-i18n="estimator_badge">PROJECT ESTIMATOR</span>
+          </div>
+          <h3 data-i18n="estimator_title">Plan Your Project Scope</h3>
+          <p data-i18n="estimator_subtitle">Select your project requirements below to configure a custom scope and auto-populate your inquiry.</p>
+        </div>
+
+        <div class="estimator-grid">
+          <div class="estimator-group">
+            <label for="estService" data-i18n="est_label_service">1. Select Primary Service</label>
+            <select id="estService" class="estimator-select">
+              <option value="Website Development" data-i18n="s1_title">Website Development</option>
+              <option value="Graphic Designing" data-i18n="s2_title">Graphic Designing</option>
+              <option value="SEO Optimization" data-i18n="s3_title">SEO Optimization</option>
+              <option value="Social Media Marketing" data-i18n="s4_title">Social Media Marketing</option>
+              <option value="AI Automation" data-i18n="s5_title">AI Automation</option>
+              <option value="Business Solutions" data-i18n="s6_title">Business Solutions</option>
+            </select>
+          </div>
+
+          <div class="estimator-group">
+            <label for="estTier" data-i18n="est_label_tier">2. Project Scale</label>
+            <select id="estTier" class="estimator-select">
+              <option value="startup" data-i18n="est_tier_startup">Startup / Small Business</option>
+              <option value="growth" data-i18n="est_tier_growth">Growing Brand / Scaling</option>
+              <option value="enterprise" data-i18n="est_tier_custom">Enterprise / Custom Scope</option>
+            </select>
+          </div>
+
+          <div class="estimator-group">
+            <label for="estTimeline" data-i18n="est_label_timeline">3. Target Timeline</label>
+            <select id="estTimeline" class="estimator-select">
+              <option value="express" data-i18n="est_time_urgent">Express (1-2 Weeks)</option>
+              <option value="standard" selected data-i18n="est_time_standard">Standard (3-4 Weeks)</option>
+              <option value="flexible" data-i18n="est_time_flexible">Flexible / Ongoing</option>
+            </select>
+          </div>
+
+          <div class="estimator-group">
+            <button type="button" id="estApplyBtn" class="btn btn-primary" style="white-space: nowrap; height: 48px;">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="est_btn_apply">Apply Scope to Inquiry Form</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Information Panel -->
+        <div class="contact-info-panel">
+          <div>
+            <h3 data-i18n="contact_info_title" style="margin-bottom: 1rem;">Contact Details</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+              We work with founders, entrepreneurs, and businesses worldwide. Get in touch directly through any channel below.
+            </p>
+
+            <div class="contact-info-list">
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-item-detail">
+                  <h4 data-i18n="contact_addr_label">Location</h4>
+                  <p data-i18n="contact_addr_val">Islamabad, Pakistan (Serving clients worldwide)</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="contact-item-detail">
+                  <h4 data-i18n="contact_email_label">Direct Email</h4>
+                  <p><a href="javascript:void(0)" onclick="openAgencyEmail()" data-i18n="contact_email_val">[your-email@domain.com]</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div class="contact-item-detail">
+                  <h4 data-i18n="contact_phone_label">Phone / WhatsApp</h4>
+                  <p><a href="javascript:void(0)" onclick="openAgencyWhatsApp()" data-i18n="contact_phone_val">[Your WhatsApp Number]</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-solid fa-clock"></i></div>
+                <div class="contact-item-detail">
+                  <h4 data-i18n="contact_hours_label">Hours</h4>
+                  <p data-i18n="contact_hours_val">Monday - Saturday: 9:00 AM - 7:00 PM (PKT)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Quick Action Buttons -->
+          <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1.5rem;">
+            <button onclick="openAgencyWhatsApp()" class="btn btn-whatsapp" style="width: 100%;">
+              <i class="fa-brands fa-whatsapp"></i> <span data-i18n="contact_btn_whatsapp">Message on WhatsApp</span>
+            </button>
+            <button onclick="openAgencyEmail()" class="btn btn-secondary" style="width: 100%;">
+              <i class="fa-solid fa-envelope"></i> <span data-i18n="contact_btn_email">Send Direct Email</span>
+            </button>
+            <div class="config-note-badge" data-i18n="contact_config_note">
+              💡 Note: WhatsApp number and business email can be edited anytime in assets/js/main.js (AGENCY_CONFIG).
+            </div>
+          </div>
+        </div>
+
+        <!-- Working Contact Form -->
+        <div class="contact-form-card">
+          <h3 data-i18n="form_title">Project Inquiry Form</h3>
+          <div class="frontend-notice" data-i18n="form_frontend_notice">
+            Frontend Demonstration: Inquiries are validated in real-time, stored locally for your review, and can be sent directly via WhatsApp or Email.
+          </div>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="userName" data-i18n="form_name_label">Full Name *</label>
+                <input type="text" id="userName" class="form-control" required placeholder="e.g. John Doe / علی خان" data-i18n-placeholder="form_name_placeholder" />
+                <span class="field-error-text" id="errUserName"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="userEmail" data-i18n="form_email_label">Email Address *</label>
+                <input type="email" id="userEmail" class="form-control" required placeholder="e.g. name@company.com" data-i18n-placeholder="form_email_placeholder" />
+                <span class="field-error-text" id="errUserEmail"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="userPhone" data-i18n="form_phone_label">Phone / WhatsApp Number (Optional)</label>
+                <input type="tel" id="userPhone" class="form-control" placeholder="+92 300 0000000" data-i18n-placeholder="form_phone_placeholder" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="userSubject" data-i18n="form_subject_label">Service / Subject *</label>
+                <input type="text" id="userSubject" class="form-control" required placeholder="e.g. Website Development for new startup" data-i18n-placeholder="form_subject_placeholder" />
+                <span class="field-error-text" id="errUserSubject"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="userMessage" data-i18n="form_message_label">Project Details & Message *</label>
+              <textarea id="userMessage" class="form-control" required placeholder="Briefly explain your business, project goals, timeline, and requirements..." data-i18n-placeholder="form_message_placeholder"></textarea>
+              <span class="field-error-text" id="errUserMessage"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <i class="fa-solid fa-paper-plane"></i> <span data-i18n="form_submit_btn">Submit Inquiry</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. Footer (Professional International Agency)
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Col 1: About Agency with Brand Logo -->
+        <div class="footer-col-about">
+          <a href="#home" class="brand-logo" aria-label="Saqi Digital Agency Home">
+            <svg class="brand-logo-svg" viewBox="0 0 280 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="60" height="60" rx="16" fill="#0f172a" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+              <path d="M 44 20 C 44 14 36 12 28 12 C 18 12 14 18 14 24 C 14 34 38 31 38 41 C 38 48 30 49 24 49 C 16 49 14 43 14 41" 
+                    stroke="url(#headerSaqiGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="44" cy="20" r="3.5" fill="#38bdf8" />
+              <circle cx="14" cy="41" r="3.5" fill="#8b5cf6" />
+              <text x="76" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="800" letter-spacing="-0.03em" fill="#ffffff">SAQI</text>
+              <text x="146" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="800" letter-spacing="-0.03em" fill="url(#headerSaqiGrad)">.</text>
+              <text x="77" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="700" letter-spacing="0.22em" fill="#94a3b8">DIGITAL AGENCY</text>
+            </svg>
+          </a>
+          <p data-i18n="footer_about">
+            Saqi Digital Agency is a specialized digital solutions firm empowering small businesses, startups, and entrepreneurs with high-performance websites, creative branding, and smart digital automation.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://linkedin.com" target="_blank" class="footer-social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://twitter.com" target="_blank" class="footer-social-btn" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://github.com" target="_blank" class="footer-social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://instagram.com" target="_blank" class="footer-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" class="footer-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://dribbble.com" target="_blank" class="footer-social-btn" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="footer-title" data-i18n="footer_quick_links">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#services" data-i18n="nav_services">Services</a></li>
+            <li><a href="#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
+            <li><a href="#why-us" data-i18n="nav_why_us">Why Choose Us</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services (Pre-fills form on click) -->
+        <div>
+          <h4 class="footer-title" data-i18n="footer_services">Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="#contact" class="footer-service-link" data-service-name="Website Development" data-i18n="s1_title">Website Development</a></li>
+            <li><a href="#contact" class="footer-service-link" data-service-name="Graphic Designing" data-i18n="s2_title">Graphic Designing</a></li>
+            <li><a href="#contact" class="footer-service-link" data-service-name="SEO Optimization" data-i18n="s3_title">SEO Optimization</a></li>
+            <li><a href="#contact" class="footer-service-link" data-service-name="Social Media Marketing" data-i18n="s4_title">Social Media Marketing</a></li>
+            <li><a href="#contact" class="footer-service-link" data-service-name="AI Automation" data-i18n="s5_title">AI Automation</a></li>
+            <li><a href="#contact" class="footer-service-link" data-service-name="Business Solutions" data-i18n="s6_title">Business Solutions</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact Info -->
+        <div>
+          <h4 class="footer-title" data-i18n="footer_contact_info">Contact Information</h4>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-location-dot" style="margin-right: 6px; color: var(--brand-cyan);"></i> <span data-i18n="contact_addr_val">Islamabad, Pakistan (Serving clients worldwide)</span></li>
+            <li><i class="fa-solid fa-envelope" style="margin-right: 6px; color: var(--brand-cyan);"></i> <span data-i18n="contact_email_val">[your-email@domain.com]</span></li>
+            <li><i class="fa-brands fa-whatsapp" style="margin-right: 6px; color: var(--whatsapp);"></i> <span data-i18n="contact_phone_val">[Your WhatsApp Number]</span></li>
+            <li><i class="fa-solid fa-clock" style="margin-right: 6px; color: var(--brand-cyan);"></i> <span data-i18n="contact_hours_val">Monday - Saturday: 9:00 AM - 7:00 PM (PKT)</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 <span style="font-weight: 700;">Saqi Digital Agency</span>. <span data-i18n="footer_rights">All Rights Reserved. Engineered with precision and passion.</span>
+        </div>
+        <div>
+          <span style="color: var(--brand-cyan); font-weight: 700; letter-spacing: 0.05em;">INTERNATIONAL EDITION (EN / اردو)</span>
+        </div>
+        <div class="footer-disclaimer-box" data-i18n="footer_disclaimer">
+          Disclaimer: This portfolio contains representative agency concepts and demonstrations designed to showcase our engineering and design capabilities.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Floating Widgets: WhatsApp & Back to Top
+       ========================================================================== -->
+  <!-- Pulsing WhatsApp Floating Button -->
+  <a href="javascript:void(0)" onclick="openAgencyWhatsApp()" class="floating-whatsapp" aria-label="Contact Saqi Digital Agency on WhatsApp" title="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ==========================================================================
+       Modals: Service Deliverables, Portfolio Detail & Contact Confirmation
+       ========================================================================== -->
+  <!-- Service Scope & Deliverables Modal -->
+  <div class="modal-overlay" id="serviceModal">
+    <div class="modal-content">
+      <button class="modal-close" id="serviceModalClose" aria-label="Close modal">&times;</button>
+      <h3 id="serviceModalTitle" style="font-size: 1.5rem; margin-bottom: 0.75rem;"></h3>
+      <p id="serviceModalDesc" style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;"></p>
+      <h4 data-i18n="modal_deliverables_title" style="font-size: 1.05rem; margin-bottom: 0.75rem; color: var(--brand-cyan);">Service Deliverables & Scope</h4>
+      <ul id="serviceModalFeatures" style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 2rem;"></ul>
+      <button class="btn btn-primary" id="serviceModalRequestBtn" style="width: 100%;">
+        <span data-i18n="modal_request_service_btn">Select & Inquire</span> <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Portfolio Detail Modal -->
+  <div class="modal-overlay" id="portfolioModal">
+    <div class="modal-content" style="max-width: 680px;">
+      <button class="modal-close" id="portfolioModalClose" aria-label="Close modal">&times;</button>
+      <div style="border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1.5rem; height: 280px;">
+        <img id="portfolioModalImg" src="" alt="Project Preview" style="width: 100%; height: 100%; object-fit: cover;" />
+      </div>
+      <h3 id="portfolioModalTitle" style="font-size: 1.5rem; margin-bottom: 0.75rem;"></h3>
+      <p id="portfolioModalDesc" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.5rem;"></p>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="#contact" onclick="document.getElementById('portfolioModal').classList.remove('active')" class="btn btn-primary btn-sm">Request Similar Project</a>
+        <button onclick="openAgencyWhatsApp('Hello! I am interested in building a project similar to your case study.')" class="btn btn-whatsapp btn-sm">
+          <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Form Success Modal -->
+  <div class="modal-overlay" id="formSuccessModal">
+    <div class="modal-content" style="text-align: center; max-width: 520px;">
+      <div style="width: 68px; height: 68px; border-radius: 50%; background: rgba(16, 185, 129, 0.15); color: var(--brand-emerald); display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem;">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <h3 data-i18n="form_success_title" style="font-size: 1.5rem; margin-bottom: 0.75rem;">Inquiry Saved Successfully!</h3>
+      <p data-i18n="form_success_desc" style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.6; margin-bottom: 1.75rem;">
+        Your inquiry details have been validated and saved to local storage. You can also send them directly via WhatsApp or Email below for an instant response.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1rem;">
+        <button class="btn btn-whatsapp" id="modalSendWa">
+          <i class="fa-brands fa-whatsapp"></i> <span data-i18n="form_send_wa_btn">Forward via WhatsApp</span>
+        </button>
+        <button class="btn btn-secondary" id="modalSendEmail">
+          <i class="fa-solid fa-envelope"></i> <span data-i18n="form_send_email_btn">Send via Email Client</span>
+        </button>
+      </div>
+      <button class="btn btn-primary btn-sm" id="formSuccessClose" data-i18n="form_modal_close" style="width: 100%;">Close Window</button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Scripts
+       ========================================================================== -->
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

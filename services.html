@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services | Saqi Digital Agency</title>
+  <meta name="description" content="Explore our high-impact services: Web Development, Graphic Design, SEO, Social Media Marketing, AI Automation, and Business Solutions." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50%' y='65%' font-size='60' font-weight='bold' text-anchor='middle' fill='white' font-family='sans-serif'>S</text></svg>" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+        <span>Saqi<span class="text-gradient">Digital</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a></li>
+        <li><a href="services.html" class="nav-link active" data-i18n="nav_services">Our Services</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-i18n="nav_portfolio">Portfolio</a></li>
+        <li><a href="team.html" class="nav-link" data-i18n="nav_team">Our Team</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <button id="langToggle" class="switch-btn" title="Switch Language / زبان تبدیل کریں"><i class="fa-solid fa-globe"></i> اردو</button>
+        <button id="themeToggle" class="switch-btn" title="Toggle Theme"><i class="fa-solid fa-sun"></i></button>
+        <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="nav_quote">Get a Quote</a>
+        <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 3rem); padding-bottom: 3rem; background: var(--gradient-glow); text-align: center;">
+    <div class="container">
+      <div class="badge" data-i18n="services_badge">WHAT WE EXCEL AT</div>
+      <h1 class="section-title" data-i18n="services_title">World-Class Services Built for Growth</h1>
+      <p style="color: var(--text-muted); max-width: 680px; margin: 0 auto;" data-i18n="services_subtitle">
+        From robust web development to intelligent AI automation, we provide end-to-end digital solutions tailored to your unique business goals.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="section" style="padding-top: 1rem;">
+    <div class="container">
+      <div class="services-grid">
+        <!-- Service 1: Website Development -->
+        <div class="service-card">
+          <div class="service-icon-box"><i class="fa-solid fa-code"></i></div>
+          <h3 data-i18n="s1_title">Website Development</h3>
+          <p data-i18n="s1_desc">Custom, ultra-fast, and responsive web platforms built with modern architectures for maximum conversion.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s1_f1">Responsive & Mobile-First Design</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s1_f2">E-Commerce & Custom Web Apps</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s1_f3">High Speed & Core Web Vitals Optimization</span></li>
+          </ul>
+          <div class="service-footer">
+            <button class="service-btn open-service-modal" data-service="web">
+              <span data-i18n="services_learn_more">Learn More & Pricing</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 2: Graphic Designing -->
+        <div class="service-card">
+          <div class="service-icon-box"><i class="fa-solid fa-pen-nib"></i></div>
+          <h3 data-i18n="s2_title">Graphic Designing</h3>
+          <p data-i18n="s2_desc">Visual identities, UI/UX designs, and marketing assets that captivate audiences and establish brand authority.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s2_f1">Brand Identity, Logos & Style Guides</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s2_f2">Modern UI/UX for Web & Mobile</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s2_f3">Marketing Collateral & Social Creatives</span></li>
+          </ul>
+          <div class="service-footer">
+            <button class="service-btn open-service-modal" data-service="graphic">
+              <span data-i18n="services_learn_more">Learn More & Pricing</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 3: SEO Optimization -->
+        <div class="service-card">
+          <div class="service-icon-box"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+          <h3 data-i18n="s3_title">SEO Optimization</h3>
+          <p data-i18n="s3_desc">Dominate search engine rankings, attract high-intent organic traffic, and outrank your top competitors.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s3_f1">Technical & On-Page SEO Audits</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s3_f2">High-Authority Link Building & Outreach</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s3_f3">Local SEO & Google Business Profile Growth</span></li>
+          </ul>
+          <div class="service-footer">
+            <button class="service-btn open-service-modal" data-service="seo">
+              <span data-i18n="services_learn_more">Learn More & Pricing</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 4: Social Media Marketing -->
+        <div class="service-card">
+          <div class="service-icon-box"><i class="fa-solid fa-bullhorn"></i></div>
+          <h3 data-i18n="s4_title">Social Media Marketing</h3>
+          <p data-i18n="s4_desc">Data-driven ad campaigns and viral content strategies that convert followers into high-paying customers.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s4_f1">Meta, Google & LinkedIn Paid Ads</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s4_f2">Engaging Content Creation & Management</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s4_f3">Audience Targeting & Analytics Tracking</span></li>
+          </ul>
+          <div class="service-footer">
+            <button class="service-btn open-service-modal" data-service="smm">
+              <span data-i18n="services_learn_more">Learn More & Pricing</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 5: AI Automation -->
+        <div class="service-card">
+          <div class="service-icon-box"><i class="fa-solid fa-brain"></i></div>
+          <h3 data-i18n="s5_title">AI Automation</h3>
+          <p data-i18n="s5_desc">Automate repetitive workflows, integrate custom AI chatbots, and save hundreds of operational hours.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s5_f1">Custom AI Chatbots & Customer Assistants</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s5_f2">Zapier / Make / CRM Workflow Automation</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s5_f3">Intelligent Lead Generation Systems</span></li>
+          </ul>
+          <div class="service-footer">
+            <button class="service-btn open-service-modal" data-service="ai">
+              <span data-i18n="services_learn_more">Learn More & Pricing</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 6: Business Solutions -->
+        <div class="service-card">
+          <div class="service-icon-box"><i class="fa-solid fa-briefcase"></i></div>
+          <h3 data-i18n="s6_title">Business Solutions</h3>
+          <p data-i18n="s6_desc">Strategic consulting, enterprise ERP/CRM integration, and digital roadmaps that scale your company smoothly.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s6_f1">Custom CRM & ERP Implementation</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s6_f2">Cloud Infrastructure & Cybersecurity</span></li>
+            <li><i class="fa-solid fa-check"></i> <span data-i18n="s6_f3">Digital Transformation Consulting</span></li>
+          </ul>
+          <div class="service-footer">
+            <button class="service-btn open-service-modal" data-service="business">
+              <span data-i18n="services_learn_more">Learn More & Pricing</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="cta-banner">
+        <h2 data-i18n="cta_title">Ready to Accelerate Your Digital Growth?</h2>
+        <p data-i18n="cta_desc">Let's build something extraordinary together. Contact us today for a free strategy consultation and custom proposal.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-light" data-i18n="cta_btn">Start Your Project</a>
+          <button onclick="openAgencyWhatsApp()" class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Detail Modal -->
+  <div class="modal-overlay" id="serviceModal">
+    <div class="modal-content">
+      <button class="modal-close" id="serviceModalClose">&times;</button>
+      <h3 id="serviceModalTitle" style="font-size: 1.5rem; margin-bottom: 1rem;">Service Details</h3>
+      <p id="serviceModalDesc" style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;"></p>
+      <h4 style="font-size: 1.05rem; margin-bottom: 0.75rem;">Deliverables Included:</h4>
+      <ul id="serviceModalFeatures" style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 2rem;"></ul>
+      <a href="contact.html" class="btn btn-primary" id="serviceModalRequestBtn" style="width: 100%;">
+        <span data-i18n="services_request_btn">Request Service</span> <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding-top: 0;">
+        <div>&copy; 2026 <span style="font-weight: 700;">Saqi Digital Agency</span>. <span data-i18n="footer_rights">All Rights Reserved.</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Back to Top -->
+  <a href="javascript:void(0)" onclick="openAgencyWhatsApp()" class="floating-whatsapp" aria-label="Contact Saqi Digital on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <button id="backToTop" class="back-to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

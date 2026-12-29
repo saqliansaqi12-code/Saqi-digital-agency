@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio & Case Studies | Saqi Digital Agency</title>
+  <meta name="description" content="View our portfolio of world-class web platforms, brand identities, SEO transformations, and AI automation systems." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50%' y='65%' font-size='60' font-weight='bold' text-anchor='middle' fill='white' font-family='sans-serif'>S</text></svg>" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+        <span>Saqi<span class="text-gradient">Digital</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav_services">Our Services</a></li>
+        <li><a href="portfolio.html" class="nav-link active" data-i18n="nav_portfolio">Portfolio</a></li>
+        <li><a href="team.html" class="nav-link" data-i18n="nav_team">Our Team</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact Us</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <button id="langToggle" class="switch-btn" title="Switch Language / زبان تبدیل کریں"><i class="fa-solid fa-globe"></i> اردو</button>
+        <button id="themeToggle" class="switch-btn" title="Toggle Theme"><i class="fa-solid fa-sun"></i></button>
+        <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="nav_quote">Get a Quote</a>
+        <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 3rem); padding-bottom: 2.5rem; background: var(--gradient-glow); text-align: center;">
+    <div class="container">
+      <div class="badge" data-i18n="portfolio_badge">PROVEN TRACK RECORD</div>
+      <h1 class="section-title" data-i18n="portfolio_title">Our Featured Case Studies</h1>
+      <p style="color: var(--text-muted); max-width: 680px; margin: 0 auto;" data-i18n="portfolio_subtitle">
+        Explore how we have engineered real business growth for clients across diverse global industries.
+      </p>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="section" style="padding-top: 1rem;">
+    <div class="container">
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Projects</button>
+        <button class="filter-btn" data-filter="web" data-i18n="filter_web">Web Development</button>
+        <button class="filter-btn" data-filter="graphic" data-i18n="filter_graphic">Graphic & UI/UX</button>
+        <button class="filter-btn" data-filter="seo" data-i18n="filter_seo">SEO & Marketing</button>
+        <button class="filter-btn" data-filter="ai" data-i18n="filter_ai">AI & Automation</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Project 1 -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80" alt="Apex FinTech Banking Platform" />
+            <div class="portfolio-overlay">
+              <button class="btn btn-primary btn-sm open-portfolio-modal">
+                <i class="fa-solid fa-expand"></i> <span data-i18n="portfolio_view_project">View Case Study</span>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p1_cat">Website Development</span>
+            <h3 class="portfolio-title" data-i18n="p1_title">Apex FinTech Banking Platform</h3>
+            <p class="portfolio-desc" data-i18n="p1_desc">Complete next-gen web platform with banking integrations, 99.9% uptime, and 180% increase in user signups.</p>
+            <button class="portfolio-link-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_project">View Case Study</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="portfolio-item" data-category="graphic">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=700&q=80" alt="Vogue & Luxe Brand Identity" />
+            <div class="portfolio-overlay">
+              <button class="btn btn-primary btn-sm open-portfolio-modal">
+                <i class="fa-solid fa-expand"></i> <span data-i18n="portfolio_view_project">View Case Study</span>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p2_cat">Graphic Designing</span>
+            <h3 class="portfolio-title" data-i18n="p2_title">Vogue & Luxe Brand Identity</h3>
+            <p class="portfolio-desc" data-i18n="p2_desc">Comprehensive luxury branding, 3D packaging design, and complete UI design system for a premium fashion line.</p>
+            <button class="portfolio-link-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_project">View Case Study</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="portfolio-item" data-category="seo">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" alt="Global SaaS SEO Growth" />
+            <div class="portfolio-overlay">
+              <button class="btn btn-primary btn-sm open-portfolio-modal">
+                <i class="fa-solid fa-expand"></i> <span data-i18n="portfolio_view_project">View Case Study</span>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p3_cat">SEO Optimization</span>
+            <h3 class="portfolio-title" data-i18n="p3_title">Global SaaS SEO Growth</h3>
+            <p class="portfolio-desc" data-i18n="p3_desc">Grew organic search traffic from 15k to 350k monthly visits in 6 months, securing #1 rankings for 40+ keywords.</p>
+            <button class="portfolio-link-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_project">View Case Study</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0a67c5574f73?auto=format&fit=crop&w=700&q=80" alt="EcoStore Omni-channel E-Commerce" />
+            <div class="portfolio-overlay">
+              <button class="btn btn-primary btn-sm open-portfolio-modal">
+                <i class="fa-solid fa-expand"></i> <span data-i18n="portfolio_view_project">View Case Study</span>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p4_cat">Website Development</span>
+            <h3 class="portfolio-title" data-i18n="p4_title">EcoStore Omni-channel E-Commerce</h3>
+            <p class="portfolio-desc" data-i18n="p4_desc">High-speed headless Shopify storefront with sub-second page loads and 64% boost in mobile checkout rate.</p>
+            <button class="portfolio-link-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_project">View Case Study</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="portfolio-item" data-category="ai">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=700&q=80" alt="Enterprise AI Customer Copilot" />
+            <div class="portfolio-overlay">
+              <button class="btn btn-primary btn-sm open-portfolio-modal">
+                <i class="fa-solid fa-expand"></i> <span data-i18n="portfolio_view_project">View Case Study</span>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p5_cat">AI Automation</span>
+            <h3 class="portfolio-title" data-i18n="p5_title">Enterprise AI Customer Copilot</h3>
+            <p class="portfolio-desc" data-i18n="p5_desc">Automated customer support chatbot handling 15,000+ tickets monthly with 92% resolution rate without human agents.</p>
+            <button class="portfolio-link-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_project">View Case Study</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="portfolio-item" data-category="seo">
+          <div class="portfolio-thumb">
+            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=700&q=80" alt="DentalCare Regional Marketing Campaign" />
+            <div class="portfolio-overlay">
+              <button class="btn btn-primary btn-sm open-portfolio-modal">
+                <i class="fa-solid fa-expand"></i> <span data-i18n="portfolio_view_project">View Case Study</span>
+              </button>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-category" data-i18n="p6_cat">Social Media Marketing</span>
+            <h3 class="portfolio-title" data-i18n="p6_title">DentalCare Regional Marketing Campaign</h3>
+            <p class="portfolio-desc" data-i18n="p6_desc">Multi-platform hyper-targeted ad campaign yielding 420+ new patient bookings in 90 days with 4.8x ROAS.</p>
+            <button class="portfolio-link-btn open-portfolio-modal">
+              <span data-i18n="portfolio_view_project">View Case Study</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Modal -->
+  <div class="modal-overlay" id="portfolioModal">
+    <div class="modal-content" style="max-width: 700px;">
+      <button class="modal-close" id="portfolioModalClose">&times;</button>
+      <div style="border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1.5rem; height: 300px;">
+        <img id="portfolioModalImg" src="" alt="Case Study Image" style="width: 100%; height: 100%; object-fit: cover;" />
+      </div>
+      <h3 id="portfolioModalTitle" style="font-size: 1.5rem; margin-bottom: 0.75rem;"></h3>
+      <p id="portfolioModalDesc" style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.7; margin-bottom: 1.5rem;"></p>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary btn-sm">Start Similar Project</a>
+        <button onclick="openAgencyWhatsApp('Hello! I was looking at your case study and want similar results for my company.')" class="btn btn-whatsapp btn-sm">
+          <i class="fa-brands fa-whatsapp"></i> Inquire on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding-top: 0;">
+        <div>&copy; 2026 <span style="font-weight: 700;">Saqi Digital Agency</span>. <span data-i18n="footer_rights">All Rights Reserved.</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp & Back to Top -->
+  <a href="javascript:void(0)" onclick="openAgencyWhatsApp()" class="floating-whatsapp" aria-label="Contact Saqi Digital on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <button id="backToTop" class="back-to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
